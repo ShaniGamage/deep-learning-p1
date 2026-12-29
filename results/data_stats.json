@@ -1,0 +1,30 @@
+{
+  "raw_rows": 15059,
+  "removed_empty": 0,
+  "removed_conflicting_label_rows": 41,
+  "removed_exact_duplicates": 205,
+  "final_rows": 14813,
+  "sizes": {
+    "train": 10369,
+    "val": 2222,
+    "test": 2222
+  },
+  "label_counts": {
+    "train": [
+      5304,
+      1667,
+      3398
+    ],
+    "val": [
+      1136,
+      358,
+      728
+    ],
+    "test": [
+      1137,
+      357,
+      728
+    ]
+  },
+  "test_md5": "ec3023860713cb386e8c788331d412a0"
+}
