@@ -27,7 +27,8 @@
   "features": "word",
   "best_param": 1,
   "val_macro_f1": 0.5486114563530914,
-  "train_time_s": 1.1154668999370188,
+  "train_time_s": 2.3897228001151234,
+  "inference_ms_per_text": 0.0682414041913402,
   "n_features": 34565,
   "seed": 42
 }

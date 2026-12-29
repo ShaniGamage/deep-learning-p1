@@ -1,0 +1,34 @@
+{
+  "run": "nb_word_char",
+  "accuracy": 0.6476147614761476,
+  "macro_f1": 0.543506882568984,
+  "weighted_f1": 0.6265316342552293,
+  "per_class": {
+    "negative": {
+      "precision": 0.6787603930461074,
+      "recall": 0.7897977132805629,
+      "f1-score": 0.7300813008130081,
+      "support": 1137.0
+    },
+    "neutral": {
+      "precision": 0.4088050314465409,
+      "recall": 0.18207282913165265,
+      "f1-score": 0.25193798449612403,
+      "support": 357.0
+    },
+    "positive": {
+      "precision": 0.6432432432432432,
+      "recall": 0.6538461538461539,
+      "f1-score": 0.6485013623978202,
+      "support": 728.0
+    }
+  },
+  "model": "nb",
+  "features": "word+char",
+  "best_param": 0.1,
+  "val_macro_f1": 0.5502936690157624,
+  "train_time_s": 6.924340200028382,
+  "inference_ms_per_text": 0.6918979748018073,
+  "n_features": 122322,
+  "seed": 42
+}

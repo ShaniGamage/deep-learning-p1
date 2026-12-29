@@ -1,0 +1,34 @@
+{
+  "run": "svm_char",
+  "accuracy": 0.6593159315931593,
+  "macro_f1": 0.5843504918723464,
+  "weighted_f1": 0.651842567848928,
+  "per_class": {
+    "negative": {
+      "precision": 0.6967792615868028,
+      "recall": 0.7801231310466139,
+      "f1-score": 0.7360995850622407,
+      "support": 1137.0
+    },
+    "neutral": {
+      "precision": 0.39361702127659576,
+      "recall": 0.31092436974789917,
+      "f1-score": 0.3474178403755869,
+      "support": 357.0
+    },
+    "positive": {
+      "precision": 0.7001499250374813,
+      "recall": 0.6414835164835165,
+      "f1-score": 0.6695340501792114,
+      "support": 728.0
+    }
+  },
+  "model": "svm",
+  "features": "char",
+  "best_param": 0.3,
+  "val_macro_f1": 0.5855838885552433,
+  "train_time_s": 7.319962300010957,
+  "inference_ms_per_text": 0.4221985598503839,
+  "n_features": 87757,
+  "seed": 42
+}
