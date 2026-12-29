@@ -1,0 +1,6 @@
+# Install on Colab/Kaggle (GPU) for fine-tuning
+transformers>=4.44
+accelerate>=0.33
+evaluate>=0.4
+sentencepiece>=0.2
+torch

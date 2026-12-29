@@ -1,0 +1,12 @@
+seed: 42
+
+# 15,059 Lankadeepa news comments (Senevirathne et al. 2020), 3-class version.
+# HF mirror has no dataset card / license; original authors' repos have no license file either.
+# Use for research/education, cite the paper, do NOT commit the data (download it via script).
+dataset: theekshana/sinhala-news-sentiment-classification
+text_column: comment
+label_column: label          # 0 = negative, 1 = neutral, 2 = positive
+label_names: [negative, neutral, positive]
+
+# The mirror ships a single "train" split -> we make our own fixed, stratified split.
+split: {train: 0.70, val: 0.15, test: 0.15}

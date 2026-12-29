@@ -1,0 +1,34 @@
+{
+  "run": "svm_word",
+  "accuracy": 0.6498649864986499,
+  "macro_f1": 0.551027994638812,
+  "weighted_f1": 0.6330595497894682,
+  "per_class": {
+    "negative": {
+      "precision": 0.6785980611483967,
+      "recall": 0.8003518029903254,
+      "f1-score": 0.7344632768361582,
+      "support": 1137.0
+    },
+    "neutral": {
+      "precision": 0.3557692307692308,
+      "recall": 0.20728291316526612,
+      "f1-score": 0.26194690265486725,
+      "support": 357.0
+    },
+    "positive": {
+      "precision": 0.6835066864784547,
+      "recall": 0.6318681318681318,
+      "f1-score": 0.6566738044254105,
+      "support": 728.0
+    }
+  },
+  "model": "svm",
+  "features": "word",
+  "best_param": 0.3,
+  "val_macro_f1": 0.5482946310953914,
+  "train_time_s": 1.4339189999736845,
+  "inference_ms_per_text": 0.0804380287812783,
+  "n_features": 34565,
+  "seed": 42
+}
