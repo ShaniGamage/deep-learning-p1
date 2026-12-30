@@ -1,0 +1,39 @@
+{
+  "run": "sinbert_seed44",
+  "accuracy": 0.6647164716471647,
+  "macro_f1": 0.6030892469126973,
+  "weighted_f1": 0.6594567539141416,
+  "per_class": {
+    "negative": {
+      "precision": 0.7082314588427058,
+      "recall": 0.7642919964819701,
+      "f1-score": 0.7351945854483926,
+      "support": 1137.0
+    },
+    "neutral": {
+      "precision": 0.4586206896551724,
+      "recall": 0.37254901960784315,
+      "f1-score": 0.41112828438948995,
+      "support": 357.0
+    },
+    "positive": {
+      "precision": 0.6737588652482269,
+      "recall": 0.6524725274725275,
+      "f1-score": 0.6629448709002094,
+      "support": 728.0
+    }
+  },
+  "transformer": "NLPC-UOM/SinBERT-large",
+  "seed": 44,
+  "epochs": 4,
+  "lr": 2e-05,
+  "batch_size": 16,
+  "max_length": 128,
+  "train_time_s": 460.49742024899933,
+  "inference_ms_per_text": 1.7171216926191246,
+  "gpu": "Tesla T4",
+  "best_val_macro_f1": 0.5944483076730539,
+  "tokens_per_word": 3.804573566465603,
+  "unk_rate": 0.0,
+  "pct_truncated": 22.95229522952295
+}
