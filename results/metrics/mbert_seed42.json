@@ -1,0 +1,39 @@
+{
+  "run": "mbert_seed42",
+  "accuracy": 0.5252025202520252,
+  "macro_f1": 0.3139999600784564,
+  "weighted_f1": 0.4329139792566286,
+  "per_class": {
+    "negative": {
+      "precision": 0.5387840670859538,
+      "recall": 0.9041336851363236,
+      "f1-score": 0.6752052545155993,
+      "support": 1137.0
+    },
+    "neutral": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 357.0
+    },
+    "positive": {
+      "precision": 0.4426751592356688,
+      "recall": 0.19093406593406592,
+      "f1-score": 0.2667946257197697,
+      "support": 728.0
+    }
+  },
+  "transformer": "google-bert/bert-base-multilingual-cased",
+  "seed": 42,
+  "epochs": 4,
+  "lr": 2e-05,
+  "batch_size": 16,
+  "max_length": 128,
+  "train_time_s": 621.5229641289998,
+  "inference_ms_per_text": 1.3543740810083298,
+  "gpu": "Tesla T4",
+  "best_val_macro_f1": 0.3230326183673831,
+  "tokens_per_word": 1.017752156982515,
+  "unk_rate": 0.8861547694962302,
+  "pct_truncated": 0.18001800180018002
+}
