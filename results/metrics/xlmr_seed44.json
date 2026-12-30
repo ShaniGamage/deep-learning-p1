@@ -1,0 +1,39 @@
+{
+  "run": "xlmr_seed44",
+  "accuracy": 0.7061206120612061,
+  "macro_f1": 0.6389751366149672,
+  "weighted_f1": 0.6993936450249525,
+  "per_class": {
+    "negative": {
+      "precision": 0.7475165562913907,
+      "recall": 0.7941952506596306,
+      "f1-score": 0.7701492537313432,
+      "support": 1137.0
+    },
+    "neutral": {
+      "precision": 0.49070631970260226,
+      "recall": 0.3697478991596639,
+      "f1-score": 0.4217252396166134,
+      "support": 357.0
+    },
+    "positive": {
+      "precision": 0.7167785234899329,
+      "recall": 0.7335164835164835,
+      "f1-score": 0.725050916496945,
+      "support": 728.0
+    }
+  },
+  "transformer": "FacebookAI/xlm-roberta-base",
+  "seed": 44,
+  "epochs": 4,
+  "lr": 2e-05,
+  "batch_size": 16,
+  "max_length": 128,
+  "train_time_s": 603.2144942770001,
+  "inference_ms_per_text": 1.6346813280828598,
+  "gpu": "Tesla T4",
+  "best_val_macro_f1": 0.6562877328949378,
+  "tokens_per_word": 1.7680957471176606,
+  "unk_rate": 0.0,
+  "pct_truncated": 3.7353735373537353
+}
